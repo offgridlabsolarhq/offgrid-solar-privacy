@@ -1,0 +1,1 @@
+# offgrid-solar-privacy
